@@ -1,0 +1,34 @@
+{
+  "before": [
+    {
+      "block": "base",
+      "height": 1,
+      "index": 1,
+      "tx": "fund",
+      "sender": "A",
+      "recipient": "B",
+      "amount": 30
+    },
+    {
+      "block": "old",
+      "height": 2,
+      "index": 0,
+      "tx": "late",
+      "sender": "B",
+      "recipient": "C",
+      "amount": 15
+    }
+  ],
+  "after": null,
+  "removed": [
+    "late"
+  ],
+  "added": [
+    "alt"
+  ],
+  "delta": {
+    "B": 7,
+    "C": -15,
+    "D": 8
+  }
+}

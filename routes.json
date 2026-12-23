@@ -1,0 +1,20 @@
+[
+  {
+    "minimum": 1,
+    "pairs": 380,
+    "reachable": 380,
+    "tradeoffs": 242
+  },
+  {
+    "minimum": 2000,
+    "pairs": 380,
+    "reachable": 380,
+    "tradeoffs": 198
+  },
+  {
+    "minimum": 3500,
+    "pairs": 380,
+    "reachable": 115,
+    "tradeoffs": 12
+  }
+]

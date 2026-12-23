@@ -1,0 +1,4 @@
+{"genesis":{"Mint":1000},"threshold":200,"blocks":[
+ {"name":"A","parent":"origin","transfers":[["t1","Mint","Shop",300]]},
+ {"name":"B","parent":"A","transfers":[["t2","Shop","Sam",100]]}
+]}
